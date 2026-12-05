@@ -1,0 +1,308 @@
+<html>
+<head>
+</head>
+<body>
+<h1>Salut!</h1>
+</body>
+</html>
+<h1>Primul meu site</h1>
+<h2>Bine ai venit!</h2>
+<p>Acesta este site-ul meu</P>
+<button>Apasa aici</button>
+<body style="background-color:lightblue;">
+<h1 style="color:red; font-sizw:45px;">
+<h2 style="color: black;">
+Bine ai venit!
+<p style="color: black;">
+Acesta este site-ul meu.
+<img src="poza.jpg" width="300">
+<nav>
+    <a href="#acasa">Acasă</a>
+    <a href="#despre">Despre</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<h2 id="acasa">Acasă</h2>
+<p>Bine ai venit pe site-ul meu!</p>
+
+<h2 id="despre">Despre</h2>
+<p>Acesta este primul meu site.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Mă poți contacta aici.</p>
+<h2>Meniul meu</h2>
+
+<a href="#acasa">Acasă</a> |
+<a href="#despre">Despre mine</a> |
+<a href="#contact">Contact</a>
+
+<h2 id="acasa">Acasă</h2>
+<p>Bine ai venit pe site!</p>
+
+<h2 id="despre">Despre mine</h2>
+<p>Acesta este primul meu site.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Scrie-mi un mesaj!</p>
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Site-ul meu</title>
+
+    <style>
+        body {
+            background-color: #222244;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: orange;
+            font-size: 45px;
+        }
+
+        a {
+            color: yellow;
+            margin: 10px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Site-ul meu</h1>
+
+    <nav>
+        <a href="#acasa">Acasă</a>
+        <a href="#despre">Despre</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <h2 id="acasa">Acasă</h2>
+    <p>Bine ai venit pe site-ul meu!</p>
+
+    <h2 id="despre">Despre mine</h2>
+    <p>Acesta este primul meu site.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p>Mă poți contacta aici.</p>
+
+</body>
+</html>
+button {
+    background-color: orange;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+<button>Apasă aici!</button>
+<button onclick="salut()">Apasă aici!</button>
+<script>
+function salut() {
+    alert("Salut! Ai reușit să creezi primul tău site!");
+}
+</script>
+<h2>Trimite un mesaj</h2>
+
+<form onsubmit="trimiteMesaj(event)">
+    <input type="text" placeholder="Scrie mesajul" required>
+
+    <br><br>
+
+    <button type="submit">Trimite</button>
+</form>
+<script>
+function trimiteMesaj(event) {
+    event.preventDefault();
+    alert("Mesajul a fost completat!");
+}
+</script>
+<h1>Autentificare</h1>
+
+<form onsubmit="login(event)">
+
+    <input type="text"
+    placeholder="Nume de utilizator"
+    required>
+
+    <br><br>
+
+    <input type="password"
+    placeholder="Parola"
+    required>
+
+    <br><br>
+
+    <button type="submit">Conectare</button>
+
+</form>
+<script>
+function login(event) {
+    event.preventDefault();
+
+    alert("Bine ai venit pe site!");
+}
+</script>
+<h1>Creare cont</h1>
+
+<form onsubmit="register(event)">
+
+    <input type="text" placeholder="Numele tău" required>
+
+    <br><br>
+
+    <input type="email" placeholder="Email" required>
+
+    <br><br>
+
+    <input type="password" placeholder="Alege o parolă" required>
+
+    <br><br>
+
+    <button type="submit">Creează cont</button>
+
+</form>
+<script>
+function register(event) {
+    event.preventDefault();
+    alert("Cont demonstrativ creat!");
+}
+</script>
+.card {
+    background-color: #38385c;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 15px;
+    max-width: 300px;
+    box-shadow: 0 4px 10px black;
+}
+<div class="card">
+    <h2>Primul card</h2>
+    <p>Bine ai venit pe site-ul meu!</p>
+    <button>Vezi mai mult</button>
+</div>
+
+<div class="card">
+    <h2>Al doilea card</h2>
+    <p>Învață HTML cu mine!</p>
+    <button>Continuă</button>
+</div>
+button {
+    background-color: orange;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background-color: red;
+}
+background-color: #222244;
+background: linear-gradient(135deg, #141e30, #543c91);
+<h1>Galeria mea foto</h1>
+
+<div class="card">
+    <img src="poza.jpg" width="250">
+    <h2>Imaginea 1</h2>
+</div>
+
+<div class="card">
+    <img src="poza2.jpg" width="250">
+    <h2>Imaginea 2</h2>
+</div>
+
+<div class="card">
+    <img src="poza3.jpg" width="250">
+    <h2>Imaginea 3</h2>
+</div>
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Despre mine</title>
+</head>
+<body>
+
+    <h1>Despre mine</h1>
+    <p>Aceasta este a doua pagină a site-ului meu!</p>
+
+    <a href="prim.html">Înapoi la pagina principală</a>
+
+</body>
+</html>
+<a href="despre.html">Despre mine</a>
+nav {
+    background-color: #38385c;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: orange;
+}
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: block;
+        margin: 12px;
+    }
+
+    .card {
+        width: 85%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    border-radius: 12px;
+}
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin: 5px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+<nav>
+    <a href="prim.html">Acasă</a>
+    <a href="despre.html">Despre mine</a>
+    <a href="#contact">Contact</a>
+</nav>
